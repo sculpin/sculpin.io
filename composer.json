@@ -13,7 +13,7 @@
             "vendor/bin/sculpin generate --watch --server"
         ],
         "publish": [
-            "vendor/bin/sculpin generate --env=prod --output-dir=docs"
+            "vendor/bin/sculpin generate --clean --env=prod --no-interaction --output-dir=docs"
         ]
     }
 }

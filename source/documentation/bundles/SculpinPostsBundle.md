@@ -271,7 +271,7 @@ class AutoTagFromTitleMap implements MapInterface
 ### Register the Service
 
 This can be handled in any number of ways. The best way would probably be to
-publish it as a bundle and require it with `sculpin.json` or `composer.json`.
+publish it as a bundle and require it with `composer.json`.
 For the sake of brevity, we'll show an example of loading this through
 `sculpin_services.yml` just to show how to wire up the service.
 

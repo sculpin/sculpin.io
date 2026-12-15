@@ -143,6 +143,10 @@ powered_by:
                 name: Sheffield PHP User Group
                 url: https://shefphp.github.io
                 repo_url: https://github.com/ShefPHP/ShefPHP.github.io
+            -
+                name: PHP South Wales User Group
+                url: https://www.phpsouthwales.uk
+                repo_url: https://codeberg.org/phpsouthwales/website
     -
         category: Blogs/Personal Sites
         sites:

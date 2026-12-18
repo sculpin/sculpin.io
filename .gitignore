@@ -1,6 +1,5 @@
 /app/cache/*
 /app/config/sculpin_*_dev.yml
 /output_*/
-/source/components/
 /vendor/
 composer.phar
